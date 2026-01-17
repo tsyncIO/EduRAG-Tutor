@@ -1,0 +1,23 @@
+# Core
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# LLM Gateway Client (NOT LightLLM itself)
+litellm  # Use the latest available version
+
+# RAG Framework
+langchain
+langchain-community
+langchain-core
+
+# Vector Store
+chromadb
+sentence-transformers
+
+# Document Processing
+pypdf
+unstructured
+# Utilities
+numpy
